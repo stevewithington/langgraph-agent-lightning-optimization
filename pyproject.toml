@@ -7,8 +7,8 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "agentlightning>=0.3.0",
-    "langchain-openai>=1.1.7",
-    "langgraph>=1.0.7",
+    "langchain-openai>=1.1.14",
+    "langgraph>=1.0.10rc1",
     "poml>=0.0.8",
 ]
 
